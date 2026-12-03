@@ -52,9 +52,9 @@ runs:
         if [ -z "$LIBRELANE_VERSION" ]; then
           if [ "$PDK" == "ihp-sg13cmos5l" ]; then
             # sg13cmos5l needs Magic >= 8.3.657 and ciel >= 3, both introduced in LibreLane 3.1
-            LIBRELANE_VERSION="3.1.0.dev4"
+            LIBRELANE_VERSION="3.1.0.dev8"
           else
-            LIBRELANE_VERSION="3.0.14"
+            LIBRELANE_VERSION="3.0.17"
           fi
         fi
 
