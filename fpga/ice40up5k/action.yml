@@ -47,9 +47,8 @@ runs:
         python tt/tt_tool.py --create-user-config $FLOW_ARG
 
     - name: install oss-cad-suite
-      uses: YosysHQ/setup-oss-cad-suite@v4
-      with:
-        python-override: true
+      shell: bash
+      run: bash ${{ github.action_path }}/../../scripts/setup-oss-cad-suite.sh --python-override
 
     - name: Create the bitstream
       shell: bash
