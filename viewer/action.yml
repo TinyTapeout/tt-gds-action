@@ -8,7 +8,7 @@ runs:
   using: 'composite'
   steps:
     - name: Download GDS artifact
-      uses: actions/download-artifact@v7
+      uses: actions/download-artifact@v8
       with:
         name: tt_submission
 
@@ -20,7 +20,7 @@ runs:
         echo "PDK=$PDK" >> $GITHUB_ENV
 
     - name: Download gds_render (png) artifact
-      uses: actions/download-artifact@v7
+      uses: actions/download-artifact@v8
       with:
         name: gds_render
         path: gh-pages
@@ -62,7 +62,7 @@ runs:
     # A freshly uploaded artifact can be missing from the listing deploy-pages
     # reads for a few seconds, and deploy-pages fails at once if it is not there
     - name: Wait for the artifact to be listed
-      uses: actions/github-script@v8
+      uses: actions/github-script@v9
       with:
         script: |
           await require('${{ github.action_path }}/wait-for-artifact.js')({ core, name: 'github-pages-${{ github.run_attempt }}' })

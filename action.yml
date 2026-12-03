@@ -72,14 +72,14 @@ runs:
         version: tinytapeout_gds_action # I think naming a version builds a reusable packages cache for that name.
 
     - name: Checkout tt-support-tools repo
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
       with:
         repository: "${{ inputs.tools-repo }}"
         ref: "${{ inputs.tools-ref }}"
         path: tt
 
     - name: Setup python
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version: '3.11'
         cache: 'pip' # caching pip dependencies

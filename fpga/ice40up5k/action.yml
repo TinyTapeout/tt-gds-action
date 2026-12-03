@@ -20,14 +20,14 @@ runs:
   using: 'composite'
   steps:
     - name: Checkout tt-support-tools repo
-      uses: actions/checkout@v6
+      uses: actions/checkout@v7
       with:
         repository: "${{ inputs.tools-repo }}"
         path: tt
         ref: "${{ inputs.tools-ref }}"
 
     - name: Setup python
-      uses: actions/setup-python@v6
+      uses: actions/setup-python@v7
       with:
         python-version: '3.11'
         cache: 'pip' # caching pip dependencies
